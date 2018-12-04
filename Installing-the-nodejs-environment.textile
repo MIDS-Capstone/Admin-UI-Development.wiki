@@ -30,3 +30,23 @@ Commands from The Heart of Blackness
    25  sudo bower install --allow-root
    26  gulp serve
    27  history
+
+
+The steps above don't quite work for docker.  
+The following steps are what I used to get it all working in docker
+Req: ubuntu 18.10 image
+docker run -it -p 8890:3001 -p 8891:3000 --name=node-poc ubuntu:18.10
+
+apt-get update
+apt-get dist-upgrade -y
+apt-get install -y sudo git node npm
+
+git clone https://github.com/MIDS-Capstone/Admin-UI-Development
+cd Admin-UI-Development/
+
+npm i npm@latest -g
+npm install -g bower --allow-root
+npm install -g gulp --allow-root
+npm install -g event-stream --allow-root
+
+https://stackoverflow.com/questions/19335444/how-do-i-assign-a-port-mapping-to-an-existing-docker-container
