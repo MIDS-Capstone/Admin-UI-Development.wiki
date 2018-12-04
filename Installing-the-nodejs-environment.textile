@@ -39,7 +39,7 @@ docker run -it -p 8890:3001 -p 8891:3000 --name=node-poc ubuntu:18.10
 
 apt-get update
 apt-get dist-upgrade -y
-apt-get install -y sudo git node npm
+apt-get install -y sudo git curl wget node npm
 
 git clone https://github.com/MIDS-Capstone/Admin-UI-Development
 cd Admin-UI-Development/
