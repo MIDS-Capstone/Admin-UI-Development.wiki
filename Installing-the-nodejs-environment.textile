@@ -49,4 +49,20 @@ npm install -g bower --allow-root
 npm install -g gulp --allow-root
 npm install -g event-stream --allow-root
 
+bower install --allow-root
+gulp serve 
+OR to run gulp in the background...
+gulp serve &
+then as you update the page you can do a git pull and the app will auto reload :D 
+if app is background then to find the pid...
+ps aux | grep gulp
+kill <gulp pid> 
+Note no need to use -9 ok? good.
+
 https://stackoverflow.com/questions/19335444/how-do-i-assign-a-port-mapping-to-an-existing-docker-container
+Stopping the container...
+docker stop <name of container e.g. node-poc>
+Starting the container after it has already been built...
+docker start <name of container>
+Wait why can't I interact with it? Just chill dude and run this command...
+docker attach <name of container> see it's all good man.
