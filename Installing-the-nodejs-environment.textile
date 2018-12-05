@@ -45,9 +45,9 @@ git clone https://github.com/MIDS-Capstone/Admin-UI-Development
 cd Admin-UI-Development/
 
 npm i npm@latest -g
-npm install bower --allow-root
 npm install gulp --allow-root
 npm install event-stream --allow-root
+npm install bower --allow-root
 
 bower install --allow-root
 gulp serve 
